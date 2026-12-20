@@ -1,0 +1,44 @@
+
+========================================
+       IPL DATA ANALYSIS PROJECT
+========================================
+
+PROJECT OVERVIEW:
+This project performs Exploratory Data
+Analysis (EDA) on IPL cricket datasets.
+
+DATASET INFORMATION:
+Total Matches: 756
+Total Deliveries: 179055
+
+KEY FINDINGS:
+
+1. Most Successful Team:
+Mumbai Indians - 109 wins
+
+2. Top Run Scorer:
+V Kohli - 5434 runs
+
+3. Top Wicket-Taking Bowler:
+SL Malinga - 170 wickets
+
+4. Most Sixes:
+CH Gayle - 327 sixes
+
+5. Most Fours:
+S Dhawan - 526 fours
+
+6. Most Common Dismissal:
+caught
+
+7. Most Popular Toss Decision:
+field
+
+CONCLUSION:
+The project analyzed IPL match results,
+team performance, batting, bowling,
+dismissals, extras and toss decisions.
+
+========================================
+             END OF REPORT
+========================================
